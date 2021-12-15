@@ -21,7 +21,7 @@ git clone https://github.com/davy39/django-lxp Documents/Programmation/django-lx
 
 ```bash
 # On se rend dans notre dossier de travail
-cd Documents/Programmation/django-lxp
+cd ~/Documents/Programmation/django-lxp
 # On y crée un environnement virtuel de travail basé sur python3.9
 python3.9 -m venv env
 # On se connecte à notre environnement pour y travailler
@@ -34,6 +34,7 @@ python -m pip install -r requirements.txt
 # Génération de la base de donnée pour Django
 
 ```bash
+cd ~/Documents/Programmation/django-lxp
 python manage.py makemigrations
 python manage.py migrate
 ```
@@ -41,6 +42,7 @@ python manage.py migrate
 # Lancement du serveur Django
 
 ```bash
+cd ~/Documents/Programmation/django-lxp
 python manage.py runserver
 ```
 > /home/User/Documents/Programmation/django-lxp/staticfiles
