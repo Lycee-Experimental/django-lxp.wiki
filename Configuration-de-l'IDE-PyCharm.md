@@ -1,6 +1,8 @@
 Pour travailler sur notre projet, on utilise l'environnement de développement (Integrated Development Environment) Pycharm.
 Ce logiciel dédié au developpement python est gratuit dans sa [version communautaire](https://www.jetbrains.com/fr-fr/pycharm/download/download-thanks.html?platform=linux&code=PCC), mais payant pour avoir accès à des fonctionnalités supplémentaires, notamment pour le développement Web. Pour installer et activer la license pro en attendant de l'acquérir :
 
+# Installation
+
 ```bash
 # On télécharge la version pro de l'IDE
 sudo wget -c https://download-cdn.jetbrains.com/python/pycharm-professional-2021.3.tar.gz -O - | sudo tar -xz -C ~/opt/
@@ -25,3 +27,11 @@ EOT
 
 ```
 PyCharm est maintenant pret à être utilisé !
+
+# Configuration
+
+Il nous faut maintenant ouvrir notre projet et lui indiquer d'utiliser l'instalation de python3.9 dans notre environement virtuel.
+
+* Lancer le logiciel et ouvrir le dossier django-lxp -> `File` > `Open...`
+* Cliquer sur `<No Interpreter>` en bas à droite puis sur `Add interpreter...`
+* Sélectionner `Existing environment` et notre interpreter `Python3.9`
