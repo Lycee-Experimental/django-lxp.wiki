@@ -9,8 +9,6 @@ sudo apt install git
 
 # Récupération du code source de django-lxp
 
-Le code est hébergé sur le site github, pour le modifier commencer par s'y créer un compte. Demander @davy39 de vous intégrer au projet.
-
 ```bash
 # Création d'un dossier contenant notre projet
 mkdir ~/Documents/Programmation
