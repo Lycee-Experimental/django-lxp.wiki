@@ -1,3 +1,3 @@
-# Bienvenu·e·s sur le Wiki du projet django-lxp !
+Toute la docu sur ce projet et sur d'autres est passée sur la page Github du Lycée Expérimental : 
 
-A venir, toutes les infos nécessaire pour la compréhension et la poursuite du projet.
+# https://lycee-experimental.github.io
